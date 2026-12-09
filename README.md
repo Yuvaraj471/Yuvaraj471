@@ -71,6 +71,7 @@ I enjoy building practical projects with AI, computer vision and automation. I'm
 <img src="assets/world-map.svg" width="100%" alt="Pixel-art world map showing project destinations">
 
 ### LEVEL 01 — REWORTH AI
+
 <img align="right" src="assets/reworth-ai.svg" width="145" alt="Pixel-art recycling facility icon">
 
 A smart recycling reward platform that connects waste classification with a student rewards workflow.
@@ -82,6 +83,7 @@ A smart recycling reward platform that connects waste classification with a stud
 <br clear="right">
 
 ### LEVEL 02 — SKILLSWAP
+
 <img align="right" src="assets/skillswap.svg" width="145" alt="Pixel-art collaboration guild icon">
 
 A skill-based collaboration and project partner finder built around connecting people with complementary skills.
@@ -93,6 +95,7 @@ A skill-based collaboration and project partner finder built around connecting p
 <br clear="right">
 
 ### LEVEL 03 — SIGN LANGUAGE DETECTOR
+
 <img align="right" src="assets/sign-language.svg" width="145" alt="Pixel-art computer vision hand detection icon">
 
 A real-time computer vision project for detecting sign-language gestures through a camera.
@@ -104,6 +107,7 @@ A real-time computer vision project for detecting sign-language gestures through
 <br clear="right">
 
 ### LEVEL 04 — COLOR DETECTOR
+
 <img align="right" src="assets/color-detector.svg" width="145" alt="Pixel-art color detection scanner icon">
 
 A real-time color identification project using image processing and HSV color segmentation.
@@ -115,6 +119,7 @@ A real-time color identification project using image processing and HSV color se
 <br clear="right">
 
 ### LEVEL 05 — AI LEAD INTAKE & QUALIFICATION
+
 <img align="right" src="assets/lead-automation.svg" width="145" alt="Pixel-art AI workflow automation console">
 
 An AI-powered workflow that collects incoming leads, analyzes and qualifies them, and stores structured information in Google Sheets.
@@ -171,16 +176,21 @@ The lead-intake project explores how a business can collect enquiries, analyze r
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Yuvaraj471&show_icons=true&hide_border=true&bg_color=17110D&title_color=FF6B00&icon_color=FFAA00&text_color=FFF1D6" alt="GitHub profile statistics" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvaraj471&layout=compact&hide_border=true&bg_color=17110D&title_color=FF6B00&text_color=FFF1D6" alt="Most used programming languages" width="49%">
+<!-- GitHub Profile Statistics -->
+<img src="https://github-stats-extended.vercel.app/api?username=Yuvaraj471&show_icons=true&hide_border=true&bg_color=17110D&title_color=FF6B00&icon_color=FFAA00&text_color=FFF1D6" alt="GitHub profile statistics" width="49%">
+
+<!-- Most Used Programming Languages -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yuvaraj471&layout=compact&hide_border=true&bg_color=17110D&title_color=FF6B00&text_color=FFF1D6" alt="Most used programming languages" width="49%">
 
 <br><br>
 
+<!-- GitHub Contribution Streak -->
 <img src="https://streak-stats.demolab.com?user=Yuvaraj471&hide_border=true&background=17110D&stroke=FF6B00&ring=FF6B00&fire=FFAA00&currStreakLabel=FF6B00&sideLabels=FFF1D6&currStreakNum=FFF1D6&sideNums=FFF1D6&dates=AAAAAA" alt="GitHub contribution streak" width="75%">
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvaraj471&bg_color=17110D&color=FFAA00&line=FF6B00&point=FFF1D6&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+<!-- GitHub Contribution Activity Chart -->
+<img src="https://ghchart.rshah.org/FF6B00/Yuvaraj471" alt="GitHub contribution activity graph" width="100%">
 
 </div>
 
@@ -193,12 +203,4 @@ The lead-intake project explores how a business can collect enquiries, analyze r
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-OPEN_PROFILE-FF6B00?style=for-the-badge&logo=github&logoColor=0D0D0D)](https://github.com/Yuvaraj471)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-FFAA00?style=for-the-badge&logo=linkedin&logoColor=0D0D0D)](https://www.linkedin.com/in/yuvaraj-d-96a105398/)
-
-<br>
-
-**`> GAME STATUS: STILL BUILDING_`**
-
-*Thanks for entering my developer world. More levels are coming soon.*
-
-</div>
+[![LinkedIn](https://img.shields.io/b
