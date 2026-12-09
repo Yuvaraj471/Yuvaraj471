@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<title id="title">Manual Work Monster boss battle</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="1000" height="260" fill="#0D0D0D"/>
+<rect x="8" y="8" width="984" height="244" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M980 34h-28M980 34v28M20 226h28M20 226v-28M980 226h-28M980 226v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges">
+<text x="500" y="48" text-anchor="middle" fill="#FFAA00" font-family="monospace" font-size="21">BOSS: THE MANUAL WORK MONSTER</text>
+<rect x="80" y="70" width="350" height="22" fill="#0D0D0D" stroke="#FF6B00" stroke-width="3"/><rect x="85" y="75" width="245" height="12" fill="#FF6B00"/>
+<text x="255" y="120" text-anchor="middle" fill="#FFF1D6" font-family="monospace" font-size="14">AI + AUTOMATION</text>
+<rect x="650" y="100" width="95" height="85" fill="#8F3D0A" stroke="#FF6B00" stroke-width="5"/>
+<rect x="665" y="120" width="18" height="18" fill="#FFAA00"/><rect x="710" y="120" width="18" height="18" fill="#FFAA00"/>
+<rect x="675" y="160" width="45" height="12" fill="#0D0D0D"/>
+<rect x="230" y="145" width="48" height="48" fill="#FFAA00"/><rect x="240" y="155" width="10" height="10" fill="#0D0D0D"/><rect x="260" y="155" width="10" height="10" fill="#0D0D0D"/>
+<path d="M300 165h300" stroke="#FF6B00" stroke-width="5" stroke-dasharray="12 10"/>
+<text x="500" y="225" text-anchor="middle" fill="#FFF1D6" font-family="monospace" font-size="16">WEBHOOK  &gt;  GEMINI  &gt;  QUALIFY  &gt;  SHEETS</text>
+</g>
+</svg>

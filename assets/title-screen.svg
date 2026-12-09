@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">YUVARAJ.EXE title screen</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="1000" height="270" fill="#0D0D0D"/>
+<rect x="8" y="8" width="984" height="254" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M980 34h-28M980 34v28M20 236h28M20 236v-28M980 236h-28M980 236v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges">
+<path d="M80 190h840v34H80z" fill="#8F3D0A"/><path d="M110 166h780v24H110z" fill="#CC5500"/>
+<path d="M150 142h90v24h-90zM260 118h70v48h-70zM650 130h90v36h-90zM770 100h55v66h-55z" fill="#FF6B00"/>
+<path d="M0 220h1000v40H0z" fill="#0D0D0D"/>
+<path d="M160 78h24v24h-24zM810 55h18v18h-18zM730 38h12v12h-12zM280 42h14v14h-14z" fill="#FFAA00"/>
+<text x="500" y="83" text-anchor="middle" fill="#FFF1D6" font-family="monospace" font-size="19" letter-spacing="5">THE AUTOMATION QUEST</text>
+<text x="500" y="139" text-anchor="middle" fill="#FF6B00" font-family="monospace" font-weight="bold" font-size="58">YUVARAJ.EXE</text>
+<text x="500" y="177" text-anchor="middle" fill="#FFAA00" font-family="monospace" font-size="16">EVERY LINE OF CODE UNLOCKS A NEW LEVEL</text>
+<text x="500" y="215" text-anchor="middle" fill="#FFF1D6" font-family="monospace" font-size="15">▶ PRESS START  //  PLAYER 01</text>
+<path d="M72 220h24v24H72zM96 196h24v24H96zM880 196h24v24h-24zM904 220h24v24h-24z" fill="#FFAA00"/>
+</g>
+</svg>

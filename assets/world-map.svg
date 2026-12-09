@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title desc">
+<title id="title">Project world map</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="1000" height="290" fill="#0D0D0D"/>
+<rect x="8" y="8" width="984" height="274" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M980 34h-28M980 34v28M20 256h28M20 256v-28M980 256h-28M980 256v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges">
+<path d="M90 150l100-80 150 35 110-55 150 55 150-20 150 90-100 70-170-25-120 35-150-40-120 20z" fill="#38200F" stroke="#FF6B00" stroke-width="5"/>
+<path d="M165 112l40-22 25 22-25 22zM380 95l35-25 30 25-30 25zM620 118l35-20 25 20-25 20zM790 170l35-20 25 20-25 20z" fill="#FFAA00"/>
+<g fill="#FFF1D6" font-family="monospace" font-size="17">
+<text x="115" y="205">01 REWORTH</text><text x="330" y="205">02 SKILLSWAP</text><text x="540" y="205">03 SIGN DETECT</text><text x="745" y="205">04 COLOR LAB</text>
+</g>
+<path d="M190 145L350 145 420 120 655 145 815 170" fill="none" stroke="#FF6B00" stroke-width="5" stroke-dasharray="10 10"/>
+<text x="500" y="250" text-anchor="middle" fill="#FFAA00" font-family="monospace" font-size="15">FIVE PROJECT DESTINATIONS // EXPLORE THE MAP</text>
+</g>
+</svg>

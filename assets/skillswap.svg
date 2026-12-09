@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="185" viewBox="0 0 260 185" role="img" aria-labelledby="title desc">
+<title id="title">SkillSwap pixel icon</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="260" height="185" fill="#0D0D0D"/>
+<rect x="8" y="8" width="244" height="169" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M240 34h-28M240 34v28M20 151h28M20 151v-28M240 151h-28M240 151v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges">
+<rect x="35" y="35" width="70" height="70" fill="#8F3D0A" stroke="#FFAA00" stroke-width="5"/>
+<rect x="155" y="35" width="70" height="70" fill="#8F3D0A" stroke="#FFAA00" stroke-width="5"/>
+<rect x="60" y="55" width="20" height="20" fill="#FFF1D6"/><rect x="180" y="55" width="20" height="20" fill="#FFF1D6"/>
+<path d="M105 70h50m-15-15l15 15-15 15" fill="none" stroke="#FF6B00" stroke-width="8"/>
+<text x="130" y="150" text-anchor="middle" fill="#FFAA00" font-family="monospace" font-size="17">TEAM UP</text>
+</g>
+</svg>

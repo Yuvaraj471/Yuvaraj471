@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<title id="title">Player status HUD</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="1000" height="260" fill="#0D0D0D"/>
+<rect x="8" y="8" width="984" height="244" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M980 34h-28M980 34v28M20 226h28M20 226v-28M980 226h-28M980 226v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges">
+<rect x="35" y="38" width="175" height="178" fill="#0D0D0D" stroke="#FFAA00" stroke-width="4"/>
+<rect x="82" y="62" width="80" height="80" fill="#8F3D0A"/>
+<rect x="105" y="45" width="34" height="34" fill="#FFAA00"/><rect x="92" y="82" width="60" height="54" fill="#FF6B00"/>
+<rect x="99" y="93" width="12" height="12" fill="#FFF1D6"/><rect x="132" y="93" width="12" height="12" fill="#FFF1D6"/>
+<rect x="105" y="120" width="34" height="10" fill="#0D0D0D"/>
+<text x="245" y="67" fill="#FF6B00" font-family="monospace" font-size="22" font-weight="bold">PLAYER 01 // YUVARAJ D</text>
+<text x="245" y="108" fill="#FFF1D6" font-family="monospace" font-size="18">CLASS : AI &amp; DATA SCIENCE</text>
+<text x="245" y="143" fill="#FFF1D6" font-family="monospace" font-size="18">GUILD : JERUSALEM COLLEGE OF ENGINEERING</text>
+<text x="245" y="178" fill="#FFAA00" font-family="monospace" font-size="18">MISSION : BUILD INTELLIGENT SYSTEMS</text>
+<text x="245" y="210" fill="#8F3D0A" font-family="monospace" font-size="15">LOCATION : DEVELOPER WORLD</text>
+</g>
+</svg>

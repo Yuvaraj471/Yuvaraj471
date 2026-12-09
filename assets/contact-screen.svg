@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="title desc">
+<title id="title">Multiplayer connection screen</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="1000" height="245" fill="#0D0D0D"/>
+<rect x="8" y="8" width="984" height="229" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M980 34h-28M980 34v28M20 211h28M20 211v-28M980 211h-28M980 211v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges" font-family="monospace">
+<text x="500" y="75" text-anchor="middle" fill="#FF6B00" font-size="30" font-weight="bold">JOIN THE ADVENTURE</text>
+<text x="500" y="125" text-anchor="middle" fill="#FFF1D6" font-size="18">CONNECT // COLLABORATE // BUILD</text>
+<rect x="300" y="155" width="400" height="55" fill="#0D0D0D" stroke="#FFAA00" stroke-width="4"/>
+<text x="500" y="190" text-anchor="middle" fill="#FFAA00" font-size="18">PLAYER CONNECTION READY_</text>
+</g>
+</svg>

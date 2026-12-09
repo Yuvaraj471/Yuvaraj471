@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="210" viewBox="0 0 260 210" role="img" aria-labelledby="title desc">
+<title id="title">ReWorth AI pixel icon</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="260" height="210" fill="#0D0D0D"/>
+<rect x="8" y="8" width="244" height="194" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M240 34h-28M240 34v28M20 176h28M20 176v-28M240 176h-28M240 176v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges">
+<rect x="35" y="40" width="120" height="100" fill="#1D321C" stroke="#FFAA00" stroke-width="5"/>
+<rect x="60" y="58" width="70" height="12" fill="#FF6B00"/><rect x="60" y="82" width="70" height="40" fill="#245B32"/>
+<path d="M95 85v32m-15-16h30" stroke="#FFF1D6" stroke-width="8"/>
+<rect x="175" y="90" width="35" height="50" fill="#FF6B00"/><rect x="183" y="72" width="19" height="18" fill="#FFAA00"/>
+<text x="130" y="180" text-anchor="middle" fill="#FFAA00" font-family="monospace" font-size="16">RECYCLE + REWARD</text>
+</g>
+</svg>

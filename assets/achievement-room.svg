@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">Achievement room</title><desc id="desc">Original orange, amber and cream retro pixel-art illustration.</desc>
+<rect width="1000" height="270" fill="#0D0D0D"/>
+<rect x="8" y="8" width="984" height="254" fill="#17110D" stroke="#FF6B00" stroke-width="4"/>
+<path d="M20 34h28M20 34v28M980 34h-28M980 34v28M20 236h28M20 236v-28M980 236h-28M980 236v-28" stroke="#FFAA00" stroke-width="5" fill="none"/>
+
+<g shape-rendering="crispEdges" font-family="monospace">
+<text x="500" y="58" text-anchor="middle" fill="#FFAA00" font-size="22">PROJECT MILESTONES</text>
+<g fill="#FFAA00" stroke="#FF6B00" stroke-width="4">
+<path d="M150 100h70v55h-70zM465 100h70v55h-70zM780 100h70v55h-70z"/>
+<path d="M175 155h20v35h-20zM490 155h20v35h-20zM805 155h20v35h-20z"/>
+</g>
+<g fill="#FFF1D6" font-size="16" text-anchor="middle">
+<text x="185" y="220">AI PROJECTS</text><text x="500" y="220">FULL STACK</text><text x="815" y="220">AUTOMATION</text>
+</g>
+</g>
+</svg>
