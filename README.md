@@ -22,7 +22,7 @@
 
 <img src="assets/player-hud.svg" width="100%" alt="Player status HUD">
 
-Hey! I'm **Yuvaraj D**, a third-year **Artificial Intelligence and Data Science** student at **Jerusalem College of Engineering**, an AI enthusiast and startup founder.
+Hey! I'm **Yuvaraj D**, a third-year **Artificial Intelligence and Data Science** student at **Jerusalem College of Engineering**, an AI enthusiast.
 
 I enjoy building practical projects with AI, computer vision and automation. I'm especially interested in turning repetitive business processes into intelligent workflows.
 
